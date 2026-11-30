@@ -3,7 +3,7 @@
 
 Source: <https://www.extremenetworks.com/support/compatibility-matrices/sw-release-extremexos-eos>
 
-Updated on 16 July 2026.
+Updated on 23 November 2026.
 
 The following table lists recommended ExtremeXOS (EXOS) and Switch Engine releases for each hardware platform.
 
@@ -37,28 +37,28 @@ When deploying any software release, customers should always review the Release 
 
 | Platform | Maintenance Release | Feature Release |
 |---|---|---|
-| 4120 | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 4220 | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 5120 | Switch Engine 33.6.1.14 | Switch Engine 33.7.1.6 |
-| 5320-16P-2MXT-2X | Switch Engine 33.6.1.14 | Switch Engine 33.7.1.6 |
-| 5320 (all other models) | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 5420M-24W-24S-4YE | Switch Engine 33.6.1.14 | Switch Engine 33.7.1.6 |
-| 5420 (all other models) | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 5520 | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 5720 | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 7520 | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| 7720 | Switch Engine 32.7.4.15 | Switch Engine 33.7.1.6 |
-| X435 | EXOS 32.7.4.15 | EXOS 33.7.1.6 |
-| X440-G2 | EXOS 32.7.4.15 | EXOS 33.7.1.6 |
-| X450-G2 | EXOS 32.7.4.15 | EXOS 33.7.1.6 |
-| X460-G2 | EXOS 32.7.4.15 | EXOS 33.7.1.6 |
-| X465 | EXOS 32.7.4.15 | EXOS 33.7.1.6 |
-| X590 | EXOS 32.7.4.15 | EXOS 32.7.4.15 |
+| 4120 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 4220 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5120 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5320-16P-2MXT-2X | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5320 (all other models) | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5420M-24W-24S-4YE | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5420 (all other models) | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5520 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 5720 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 7520 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| 7720 | Switch Engine 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 |
+| X435 | EXOS 33.7.1.6-Patch1-32 | EXOS 34.1.1.13 |
+| X440-G2 | EXOS 33.7.1.6-Patch1-32 | EXOS 33.7.1.6-Patch1-32 |
+| X450-G2 | EXOS 33.7.1.6-Patch1-32 | EXOS 33.7.1.6-Patch1-32 |
+| X460-G2 | EXOS 33.7.1.6-Patch1-32 | EXOS 33.7.1.6-Patch1-32 |
+| X465 | EXOS 33.7.1.6-Patch1-32 | EXOS 34.1.1.13 |
+| X590 | EXOS 33.7.1.6-Patch1-32 | EXOS 32.7.4.15-Patch1-14 |
 | X620-T/P (copper) | EXOS 31.7.4.2-Patch1-7 | EXOS 31.7.4.2-Patch1-7 |
-| X620-X | EXOS 32.7.4.15 | EXOS 32.7.4.15 |
+| X620-X | EXOS 32.7.4.15-Patch1-14 | EXOS 32.7.4.15-Patch1-14 |
 | X670-G2 | EXOS 31.7.4.2-Patch1-7 | EXOS 31.7.4.2-Patch1-7 |
-| X690 | EXOS 32.7.4.15 | EXOS 32.7.4.15 |
-| X695 | EXOS 32.7.4.15 | EXOS 33.7.1.6 |
+| X690 | EXOS 32.7.4.15-Patch1-14 | EXOS 32.7.4.15-Patch1-14 |
+| X695 | EXOS 33.7.1.6-Patch1-32 | EXOS 34.1.1.13 |
 | X870 | EXOS 31.7.4.2-Patch1-7 | EXOS 31.7.4.2-Patch1-7 |
-| V300 | Switch Engine 32.7.4.15 or EXOS 32.7.4.15 | Switch Engine 33.7.1.6 or EXOS 33.7.1.6 |
-| V400 | Switch Engine 32.7.4.15 or EXOS 32.7.4.15 | Switch Engine 33.7.1.6 or EXOS 33.7.1.6 |
+| V300 | Switch Engine 33.7.1.6-Patch1-32 or EXOS 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 or EXOS 34.1.1.13 |
+| V400 | Switch Engine 33.7.1.6-Patch1-32 or EXOS 33.7.1.6-Patch1-32 | Switch Engine 34.1.1.13 or EXOS 34.1.1.13 |

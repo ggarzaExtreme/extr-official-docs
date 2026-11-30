@@ -331,7 +331,7 @@ Extreme Networks products that have reached their End of Service Life (EOSL) dat
 | 10/25/2024 | Summit | X620 | End of Sale Notification for Summit X620x Fiber Platform |
 | 9/20/2024 | Optics | 40G-LM4-QSFP160M | End of Sale Notification for Optical Transceiver 40G-LM4-QSFP160M |
 | 9/9/2024 | SRA | SLX 9740 | End of Sale Notification for SLX 9740 Platform and Bundles |
-| 9/20/2026 | AH | AP305C | Update to End-of-Sale Announcement for Wireless Access Point AP305C |
+| 10/15/2026 | AH | AP305C | Update to End-of-Sale Announcement for Wireless Access Point AP305C |
 | 6/12/2025 | Summit | 10953 | End-of-Sale Notification for Extreme Networks 10953 350W Power Supply |
 | 6/12/2025 | Summit | 16535A, 16533 | Update to End-of-Sale Notification for 16535A (X440-G2-48p-10GE4) and 16533 (X440-G2-24p-10GE4) Switches |
 | 4/7/2023 | Summit | X670 | End-of-Sale Notification for X670-G2 family |
@@ -340,7 +340,7 @@ Extreme Networks products that have reached their End of Service Life (EOSL) dat
 | 7/18/2025 | Summit | X695 | End of Sale Announcement for Summit X695 |
 | 12/15/2024 | WiNG Wireless | 25-90262-01R | End of Sale Announcement for 25-90262-01R |
 | 7/28/2025 | 5000 | 5420 1200W and 2000W Power Supplies | End-of-Sale Notification for Extreme Networks 5420 1200W and 2000W Power Supplies with replacements |
-| 9/20/2026 | AH | AP410C, AP410i and AP410e | Update to End-of-Sale Announcement for Wireless Access Point AP410C, AP410i and AP410e |
+| 10/15/2026 | AH | AP410C, AP410i and AP410e | Update to End-of-Sale Announcement for Wireless Access Point AP410C, AP410i and AP410e |
 | 10/9/2025 | EAN | VSP8400C chassis | Updated End of Sale Notification for VSP8400C chassis |
 | 10/15/2025 | ExtremeCloud | ExtremeCloud IQ Site Engine version 24.2 and older | End of Service Announcement for ExtremeCloud IQ Site Engine version 24.2 and older |
 | 11/5/2025 | Accessories | 10106 | Update to End-of-Sale Notification for Extreme Networks part 10106 |
@@ -365,6 +365,9 @@ Extreme Networks products that have reached their End of Service Life (EOSL) dat
 | 7/14/2026 | Summit & EAN | 16535A & AL3600A16-E6 | Update to End-of-Sale Notification for 16535A (X440-G2-48p-10GE4) and AL3600A16-E6 (ERS3650GTS-PWR+) Switches |
 | 8/4/2026 | AP4000 Series | AP4000 | Update to End-of-Sale Notification for Wireless Access Point AP4000-WW |
 | 9/25/2026 | XIQ | ExtremeCloud IQ Multi-Year Pilot and TAC & OS | End of Sale Announcement for ExtremeCloud IQ Multi-Year Pilot and TAC & OS Subscriptions (aka XCIQ) for the US K-12 Market |
+| 9/28/2026 | WAN Edge | ExtremeCloud SDWAN IPE-40ax-V2 based appliances and bundles | End-of-Sale Notification for ExtremeCloud SDWAN IPE-40ax-V2 based appliances and bundles |
+| 10/7/2026 | XIQ-NAC and Secure | ExtremeControl NAC Subscriptions and ExtremeCloud UZTNA | End of Sale Announcement for ExtremeControl NAC Subscriptions and ExtremeCloud UZTNA Subscriptions |
+| 10/29/2026 | 8000 | 8520 & 8720 | End-of-Sale Announcement for the 8520 and 8720 Series |
 
 ### Legacy WLAN EOS
 
