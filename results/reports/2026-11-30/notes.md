@@ -63,7 +63,12 @@ rows, 295 notice PDFs. MTBF: 2,162 rows. Visio stencils: 63 zips.
 The 90 entries flagged in To Check ("release labels the latest rule can't read") are mostly category menus
 ("Latest Documentation", "Hardware Documents", "Document Collections", "TCG/TSG", a hardware series name), not
 versions. Where a product also has numbered releases, its latest mark is correct (checked: 200 Series, the SLX
-lines). Only Summit Family Switches has none, and has no numbered software releases. Decision: leave as is.
+lines). Only Summit Family Switches has none, and has no numbered software releases. Decision: leave as is. Each entry's latest mark was checked against its menu at this scan and is right
+(reasons in `config/reviewed-release-labels.yaml`); the scanner now flags only labels not listed there.
 What "latest" means inside categorical menus can be decided later; the scanner's flag stays noisy until then
 (first appeared in this scan; the scanner added the check after the 2026-09-29 scan).
 
+### To Check, resolved after the scan
+
+- AP3020/X and AP3060 (new cloud APs, same family as AP3000/AP4000): added to the Access Points (AP3000 to AP5060) family in `config/products.yaml` and to the `cloud-wireless` profile's Installation Guide and Datasheet entries.
+- The ExtremeCloud Orchestrator, ExtremeXOS, SLX-OS Series (software) and Switch Engine entries were already in `products.yaml` and in the data-center and switch-engine profiles; nothing to add.

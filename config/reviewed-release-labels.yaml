@@ -1,0 +1,280 @@
+# Release labels the "latest" rule can't read, reviewed by hand (scan 2026-11-30). Kept by hand.
+#
+# The scanner lists under To Check only labels that are NOT named here, so a new one gets looked at once
+# and then added. Each entry's `latest` marks were checked against its menu and are right:
+#   - Menus of categories beside numbered releases (Document Collections, Hardware Documents,
+#     Related Documents, 9.x, Mobile, Log Manager, 5.x ...): latest sits on the newest numbered line.
+#   - Entries whose only options are a product or model name (4120, SLX9140, AP3915i, NX5500, "1",
+#     "Latest Release" ...): the one page is the latest.
+#   - SLX-OS style labels (18s.1.03k, 17r.2.01a, 18x.1.00bb): not major.minor numbers, but the menu is
+#     newest first, so the first option is the latest (SLX-R 18r.1.00p, SLX-S 18s.1.03k, SLX-X 18x.1.00c,
+#     SLX Series 18s.1.00).
+#   - Summit Family Switches: legacy family names, no numbered software; the entry page is the latest.
+#   - ERS 5900 Series (Hardware): the entry page is the TCG/TSG page, though Hardware Documents (19
+#     items) is the main menu. Left as is; both are reachable.
+# To add a label after reviewing it: put it under its entry, exactly as the menu spells it.
+'200 Series':
+  - '200 Series'
+'4120 Series':
+  - '4120'
+'4220 Series':
+  - '4220'
+'5120 Series':
+  - '5120'
+'5320 Series':
+  - '5320'
+'5420 Series':
+  - '5420'
+  - '5420 Series - TCG/TSG'
+'5520 Series':
+  - '5520'
+'5720 Series':
+  - '5720'
+'AP Brackets Used with Indoor Access Points':
+  - 'AP Brackets Used with Indoor Access Points'
+'AP3865e':
+  - 'AP3865e'
+'AP3912i':
+  - 'AP3912i'
+'AP3915e':
+  - 'AP3915e'
+'AP3915i':
+  - 'AP3915i'
+'AP3916ic':
+  - 'AP3916ic'
+'AP3917ie':
+  - 'AP3917ie'
+'AP3935i/e':
+  - 'AP3935i/e'
+'AP7602':
+  - 'AP-7602'
+'AP7612':
+  - 'AP-7612'
+'AP7622':
+  - 'AP-7622'
+'AP7632':
+  - 'AP7632'
+'AP7632i':
+  - 'AP7632i'
+'AP7662i/AP7662':
+  - 'AP7662i/AP7662'
+'AP8163':
+  - 'AP-8163'
+'AP8533':
+  - 'AP-8533'
+'C35':
+  - 'C35'
+'C5215':
+  - 'C5215'
+'Configuration & Orchestration Manager':
+  - '2'
+'ERS 3500 Series':
+  - 'Document Collections'
+'ERS 3500 Series (Hardware)':
+  - 'Hardware Documents'
+'ERS 3600 Series':
+  - 'Document Collections'
+'ERS 3600 Series (Hardware)':
+  - 'Hardware Documents'
+'ERS 4800 Series':
+  - 'Document Collections'
+'ERS 4800 Series (Hardware)':
+  - 'Hardware Documents'
+'ERS 4900 and 5900 Series':
+  - 'Document Collections'
+'ERS 4900 Series (Hardware)':
+  - 'Hardware Documents'
+'ERS 5000 Series':
+  - 'Document Collections'
+  - 'Hardware Documents'
+'ERS 5900 Series (Hardware)':
+  - 'Hardware Documents'
+'Extreme Agent ONE':
+  - 'Extreme Agent ONE - Latest Documentation'
+  - 'Extreme Agent ONE - Previous Documentation'
+'Extreme AirDefense':
+  - '9.x'
+  - 'Mobile'
+  - 'Platform'
+  - 'Proximity'
+'Extreme Exchange':
+  - 'Extreme Exchange - Latest Documentation'
+  - 'Extreme Exchange - Previous Documentation'
+'Extreme Intuitive Insights':
+  - 'Latest Release'
+  - 'Previous Release'
+'Extreme Platform ONE for MSP':
+  - 'Latest Release'
+  - 'Previous Release'
+'Extreme Tunnel Concentrator':
+  - 'Previous Version'
+'ExtremeAnalytics (formerly Purview, Application Analytics, and Analytics)':
+  - 'Purview'
+'ExtremeCloud OS ONE SD-WAN':
+  - 'ExtremeCloud OS ONE SD-WAN - Latest Documentation'
+  - 'ExtremeCloud SD-WAN OS ONE - Previous Documentation'
+'ExtremeWireless WiNG Software':
+  - '5.x'
+  - '5.x How-to Guides'
+'ExtremeXOS':
+  - 'ExtremeXOS'
+  - 'Related Documents'
+'Fabric Orchestrator':
+  - 'Document Collections'
+'Identity Engines':
+  - 'Document Collections'
+'MeshConnex':
+  - 'MeshConnex'
+'NX5500':
+  - 'NX5500'
+'NX9600 Series':
+  - 'NX9600 Series'
+'RFS4010':
+  - 'RFS4010'
+'Security Information & Event Manager (SIEM)':
+  - 'Log Manager'
+'SLX Series':
+  - '18s.1.00'
+  - '17r.1.00'
+  - '17r.1.01'
+  - '17r.1.01a'
+  - '17r.1.01b'
+  - '17r.100a'
+  - '17r.2.00'
+  - '17r.2.01'
+  - '17r.2.01a'
+  - '17s.1.00'
+  - '17s.1.00a'
+  - '17s.1.01'
+  - '17s.1.02'
+  - '17s.1.02a'
+  - '17s.1.02b'
+  - '17s.1.02c'
+'SLX-R Series (software)':
+  - '18r.1.00p'
+  - '16r.1.00'
+  - '16r.1.01'
+  - '17r.1.00'
+  - '17r.1.00a'
+  - '17r.1.01'
+  - '17r.1.01a'
+  - '17r.2.01'
+  - '17r.2.01a'
+  - '18r.1.00'
+  - '18r.1.00a'
+  - '18r.1.00b'
+  - '18r.1.00c'
+  - '18r.1.00d'
+  - '18r.1.00e'
+  - '18r.1.00f'
+  - '18r.1.00g'
+  - '18r.1.00h'
+  - '18r.1.00j'
+  - '18r.1.00k'
+  - '18r.1.00m'
+  - '18r.1.00n'
+  - '18r.2.00'
+  - '18r.2.00a'
+  - '18r.2.00b'
+  - '18r.2.00c'
+  - '18r.2.00d'
+'SLX-S Series (software)':
+  - '18s.1.03k'
+  - '17s.1.00'
+  - '17s.1.01'
+  - '17s.1.02'
+  - '17s.1.02b'
+  - '17s.1.02c'
+  - '18s.1.00'
+  - '18s.1.01'
+  - '18s.1.01a'
+  - '18s.1.01c'
+  - '18s.1.02'
+  - '18s.1.03'
+  - '18s.1.03a'
+  - '18s.1.03b'
+  - '18s.1.03c'
+  - '18s.1.03d'
+  - '18s.1.03e'
+  - '18s.1.03f'
+  - '18s.1.03g'
+  - '18s.1.03h'
+  - '18s.1.03j'
+'SLX-X Series (Software)':
+  - '18x.1.00c'
+  - '18x.1.00'
+  - '18x.1.00a'
+  - '18x.1.00b'
+  - '18x.1.00bb'
+'SLX9030':
+  - 'SLX9030'
+'SLX9140':
+  - 'SLX9140'
+'SLX9240':
+  - 'SLX9240'
+'SLX9540':
+  - 'SLX9540'
+'SLX9640':
+  - 'SLX9640'
+'SLX9850':
+  - 'SLX9850'
+'SmartRF':
+  - 'SmartRF'
+'Summit Family Switches':
+  - 'Summit 200 Series'
+  - 'Summit 300 Series'
+  - 'Summit Family Hardware Guides'
+  - 'Summit24x Series'
+  - 'SummitGbX'
+  - 'SummitPX1 Switch'
+'TS-524 & TW-5XX':
+  - 'TS-524 & TW-5XX'
+'Universal Compute Platform':
+  - 'Localized Documentation'
+'V2110':
+  - 'V2110'
+'VDX6740':
+  - 'VDX6740'
+'VDX6940':
+  - 'VDX6940'
+'VDX8770':
+  - 'VDX8770'
+'Virtual Machines':
+  - 'Virtual Machines'
+'VOSS White Box Edition':
+  - 'Document Collections'
+'VSP 4000 Series (Hardware)':
+  - 'Hardware Documents'
+'VSP 7200 Series (Hardware)':
+  - 'Hardware Documents'
+'VSP 8000 Series (Hardware)':
+  - 'Hardware Documents'
+  - 'Hardware (Legacy)'
+  - 'Hardware Documents (Localized)'
+'VSP 8600 Series':
+  - 'Document Collections'
+'VSP 8600 Series (Hardware)':
+  - 'Hardware Documents'
+'VSP 9000 Series':
+  - 'Document Collections'
+'VSP 9000 Series (Hardware)':
+  - 'Hardware Documents'
+'VSP Operating System Software (VOSS)':
+  - 'Document Collections'
+  - 'VOSS Related TCG/TSG'
+'VX9000':
+  - 'VX9000'
+'X440-G2':
+  - '1'
+'X450-G2':
+  - '1'
+'X460-G2':
+  - '1'
+'X620':
+  - '1'
+'X670-G2':
+  - '1'
+'X690':
+  - '1'
+'X870':
+  - '1'

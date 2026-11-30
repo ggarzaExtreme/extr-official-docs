@@ -49,6 +49,8 @@ Hardware:
     - '9920 Network Packet Broker'
   Access Points (AP3000 to AP5060):
     - 'AP3000X?'
+    - 'AP3020/X'
+    - 'AP3060'
     - 'AP3020W'
     - 'AP[45]0\d\d.*'
   Access Points (AP30 to AP1130):

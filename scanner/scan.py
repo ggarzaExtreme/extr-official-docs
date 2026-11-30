@@ -1054,10 +1054,11 @@ def to_check(cat, snaps, health, meta, old_meta):
     if missing:
         out.append("Starter profiles name entries the catalog doesn't have: %s." % ", ".join(missing))
     # release menus whose labels the latest rule can't read
+    reviewed = load_yaml(os.path.join(CONFIG, "reviewed-release-labels.yaml"), {}) or {}
     unread = sorted({r["entry"] for r in pages if r["role"] in ("entry", "release") and r["release"] and not re.match(r"^v?\d+\.\d+", r["release"])
-                     and not NOT_RELEASES.search(r["release"])})
+                     and not NOT_RELEASES.search(r["release"]) and r["release"] not in (reviewed.get(r["entry"]) or [])})
     if unread:
-        out.append("%d entries have release labels the latest rule can't read (e.g. %s): check their latest marks." % (len(unread), ", ".join(unread[:4])))
+        out.append("%d entries have release labels the latest rule can't read and config/reviewed-release-labels.yaml doesn't list (e.g. %s): check their latest marks, then add the labels there." % (len(unread), ", ".join(unread[:4])))
     # a step that got much slower than last time: the site may be throttling
     prev_rate = {s["step"]: s.get("rate", 0) for s in ((old_meta.get("timing") or {}).get("steps") or [])}
     for s in (meta.get("timing") or {}).get("steps") or []:

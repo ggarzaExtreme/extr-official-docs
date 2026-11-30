@@ -41,7 +41,10 @@ has no numbered releases.
   Command Reference and Feature Matrix are on the 9.4.0 page.
 - Latest means most recently published, not recommended. Recommendations are on the release-recommendation
   pages, which are kept as snapshots.
-- An entry whose release labels aren't numbers is flagged in To Check, so its latest mark gets a look.
+- An entry whose release labels aren't numbers is flagged in To Check, so its latest mark gets a look. The
+  90 entries found at scan 2026-11-30 were all checked and are right; they are listed in
+  `config/reviewed-release-labels.yaml` (with why), and only labels not listed there are flagged now.
+  After checking a new one, add its label to that file.
 
 **Formats and via.**
 - `pdf` via `direct`.
